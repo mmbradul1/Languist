@@ -1,0 +1,17 @@
+{
+    "expo": {
+        "name": "Languist",
+        "slug": "languist",
+        "version": "1.0.0",
+        "orientation": "default",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "automatic",
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.languist.app"
+        },
+        "platforms": [
+            "ios"
+        ]
+    }
+}
